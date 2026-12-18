@@ -1,0 +1,39 @@
+# Compiled output
+target/
+*.class
+*.jar
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Database files (contain private data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Config with credentials (IMPORTANT - never push this)
+src/main/resources/config.properties
+
+# Weka model files (too large for GitHub)
+*.model
+
+# Python cache & virtualenvs
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.qodo
+
+# Temporary / Scratch files
+src/main/java/com/phishguard/scratch/
+scratch/
+*.tmp
