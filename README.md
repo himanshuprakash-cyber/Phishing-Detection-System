@@ -195,5 +195,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-Maintained at <a href="https://github.com/himanshuprakash-cyber/Phishing-Detection-System">himanshuprakash-cyber/Phishing-Detection-System</a> · Licensed under the <a href="LICENSE">MIT License</a>.
+Maintained by Himanshu Raj Prakash at <a href="https://github.com/himanshuprakash-cyber/Phishing-Detection-System">himanshuprakash-cyber/Phishing-Detection-System</a> · Licensed under the <a href="LICENSE">MIT License</a>.
 </div>
